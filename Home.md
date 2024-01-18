@@ -6,6 +6,6 @@
 - [x] Persistent Auth using JWT, cookies & Local Storage
 - [x] Migration from MySQL to PostgreSQL
 - [x] Production test on Login & Register features
-- [ ] Logout feature
+- [x] Logout feature
 - [ ] User posts feature
 - [ ] Yet to be added...
