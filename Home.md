@@ -7,5 +7,16 @@
 - [x] Migration from MySQL to PostgreSQL
 - [x] Production test on Login & Register features
 - [x] Logout feature
-- [ ] User posts feature
+- [x] Add Posts
+- [ ] Delete Posts
+- [ ] Edit Posts
+- [ ] Like Posts
+- [ ] Comment Posts
+- [ ] Share Posts (optional)
+- [ ] Add, Edit and Delete Stories
+- [ ] Follow & Unfollow
+- [ ] Activity Tab
+- [ ] User Profile - Edit
+- [ ] Add logout and navbar options for Mobile & Tablet views
+- [ ] Add other optional features if required later on
 - [ ] Yet to be added...
