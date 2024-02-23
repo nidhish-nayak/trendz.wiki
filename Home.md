@@ -9,14 +9,13 @@
 - [x] Logout feature
 - [x] Add Posts
 - [ ] Delete Posts
-- [ ] Edit Posts
-- [ ] Like Posts
-- [ ] Comment Posts
+- [x] Like Posts
+- [x] Comment Posts
 - [ ] Share Posts (optional)
 - [ ] Add, Edit and Delete Stories
-- [ ] Follow & Unfollow
+- [x] Follow & Unfollow
 - [ ] Activity Tab
-- [ ] User Profile - Edit
-- [ ] Add logout and navbar options for Mobile & Tablet views
+- [x] User Profile - Edit
+- [x] Add logout and navbar options for Mobile & Tablet views
 - [ ] Add other optional features if required later on
 - [ ] Yet to be added...
