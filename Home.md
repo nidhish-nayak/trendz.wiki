@@ -8,14 +8,13 @@
 - [x] Production test on Login & Register features
 - [x] Logout feature
 - [x] Add Posts
-- [ ] Delete Posts
+- [x] Delete Posts
 - [x] Like Posts
 - [x] Comment Posts
-- [ ] Share Posts (optional)
-- [ ] Add, Edit and Delete Stories
+- [x] Share Posts (optional)
+- [x] Add and Delete Stories
 - [x] Follow & Unfollow
-- [ ] Activity Tab
+- [x] Activity Tab
 - [x] User Profile - Edit
 - [x] Add logout and navbar options for Mobile & Tablet views
-- [ ] Add other optional features if required later on
-- [ ] Yet to be added...
+- [ ] All features completed - Testing pending
